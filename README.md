@@ -10,6 +10,7 @@ My hands-on notes and labs from a DevOps course, organised by topic.
 | [AWS](./AWS/README.md) | IAM, EC2, EBS, Elastic IP, Security Groups, ELB, Auto Scaling |
 | [git](./git/README.md) | SSH keys, clone/pull/push, branching |
 | [docker](./docker/README.md) | Images, containers, networks, volumes, Dockerfile, Compose, YAML |
+| [kubernetes](./kubernetes/README.md) | minikube, kubeadm, kubctl, volumes, imperative and Declarative approach|
 | Azure | Coming soon |
 | Google-Cloud | Coming soon |
 
